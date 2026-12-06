@@ -1,0 +1,10 @@
+{
+  "name": "archipelego",
+  "version": "1.2.0",
+  "description": "Draw, review and narrate software architectures on a live Archipelego whiteboard. Your agent adds blocks, links and stories while the room watches.",
+  "mcpServers": {
+    "archipelego": {
+      "httpUrl": "https://archipelego.app/mcp"
+    }
+  }
+}
